@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U M O R A — Premium Custom Graphic Tees</title>
+  <meta name="description" content="UMORA crafts premium custom graphic tees. Bold by design. Built for you. Oversized fits, drop-shoulder cuts, and exclusive graphics made to order." />
+  <meta property="og:title" content="U M O R A — Premium Custom Graphic Tees" />
+  <meta property="og:description" content="Premium custom graphic tees. Bold by design. Built for you." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAV ══════════════════════════════════════════════════ -->
+  <nav id="main-nav" class="nav">
+    <div class="nav-logo">
+      <a href="#hero" class="logo-link">
+        <span class="logo-text">U M O R A</span>
+        <span class="logo-sub">Build Your Style</span>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#collections" class="nav-link">Collections</a></li>
+      <li><a href="#products" class="nav-link">Shop</a></li>
+      <li><a href="#process" class="nav-link">Process</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#order" class="nav-cta" id="nav-order-btn">Order Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#collections" class="mobile-nav-link">Collections</a></li>
+      <li><a href="#products" class="mobile-nav-link">Shop</a></li>
+      <li><a href="#process" class="mobile-nav-link">Process</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#order" class="mobile-nav-link mobile-cta">Order Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ══ HERO ══════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text" aria-hidden="true">UMORA</div>
+
+    <!-- Hero split layout -->
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="dot-accent"></span>
+          <span>Premium Custom Graphic Tees — Pakistan</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="ht-line">WEAR</span>
+          <span class="ht-line ht-accent">YOUR</span>
+          <span class="ht-line ht-serif">Story.</span>
+        </h1>
+        <p class="hero-desc">Bold by design. Built for you. Every tee crafted with intention — drop-shoulder cuts, premium cotton, and graphics that speak louder than words.</p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-dark" id="hero-shop-btn">Shop Collection</a>
+          <a href="#order" class="btn btn-outline-dark" id="hero-custom-btn">Custom Order</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-val">100%</span>
+            <span class="trust-label">Premium Cotton</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <span class="trust-val">DM</span>
+            <span class="trust-label">To Order</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <span class="trust-val">Drop</span>
+            <span class="trust-label">Shoulder Fit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-img-frame">
+          <img src="images/samurai_tee.jpg" alt="UMORA Samurai Graphic Tee" class="hero-img-main" id="hero-img" />
+          <div class="hero-img-tag">
+            <span class="hit-name">Samurai Edit</span>
+            <span class="hit-price">Made To Order</span>
+          </div>
+        </div>
+        <div class="hero-thumb-strip">
+          <button class="thumb-btn active" data-img="images/samurai_tee.jpg" data-name="Samurai Edit" aria-label="Samurai Edit"></button>
+          <button class="thumb-btn" data-img="images/speed_tee.jpg" data-name="Speed Edit" aria-label="Speed Edit"></button>
+          <button class="thumb-btn" data-img="images/squad_tee.jpg" data-name="Squad Edit" aria-label="Squad Edit"></button>
+          <button class="thumb-btn" data-img="images/urban_tee.jpg" data-name="Urban Edit" aria-label="Urban Edit"></button>
+          <button class="thumb-btn" data-img="images/vintage_tee.jpg" data-name="Vintage Edit" aria-label="Vintage Edit"></button>
+          <button class="thumb-btn" data-img="images/dragon_tee.jpg" data-name="Dragon Edit" aria-label="Dragon Edit"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ══ TICKER ════════════════════════════════════════════════ -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <span>CUSTOM GRAPHIC TEES</span><span class="tk-sep">✦</span>
+      <span>PREMIUM QUALITY</span><span class="tk-sep">✦</span>
+      <span>DROP SHOULDER FIT</span><span class="tk-sep">✦</span>
+      <span>OVERSIZED CUT</span><span class="tk-sep">✦</span>
+      <span>MADE TO ORDER</span><span class="tk-sep">✦</span>
+      <span>BUILD YOUR STYLE</span><span class="tk-sep">✦</span>
+      <span>UMORA.PK</span><span class="tk-sep">✦</span>
+      <span>CUSTOM GRAPHIC TEES</span><span class="tk-sep">✦</span>
+      <span>PREMIUM QUALITY</span><span class="tk-sep">✦</span>
+      <span>DROP SHOULDER FIT</span><span class="tk-sep">✦</span>
+      <span>OVERSIZED CUT</span><span class="tk-sep">✦</span>
+      <span>MADE TO ORDER</span><span class="tk-sep">✦</span>
+      <span>BUILD YOUR STYLE</span><span class="tk-sep">✦</span>
+      <span>UMORA.PK</span><span class="tk-sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ══ COLLECTIONS (editorial) ═══════════════════════════════ -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-eyebrow">Our Collections</span>
+        <h2 class="section-title">Crafted for the<br /><em>Bold & Fearless</em></h2>
+        <p class="section-sub">Three distinct worlds. One premium standard.</p>
+      </div>
+
+      <div class="coll-grid">
+
+        <!-- Samurai — large left -->
+        <article class="coll-card coll-featured" id="coll-samurai">
+          <div class="coll-img-wrap">
+            <img src="images/398c3e2c-53d0-42f2-a178-7aebb241920f.jpg" alt="Samurai Collection – Japanese graphic tees by UMORA" loading="lazy" />
+            <div class="coll-overlay">
+              <div class="coll-overlay-inner">
+                <span class="coll-overlay-cat">Drop Shoulder · Oversized</span>
+                <h3 class="coll-overlay-title">Samurai<br />Collection</h3>
+                <a href="#products" class="btn btn-light-sm">Explore →</a>
+              </div>
+            </div>
+          </div>
+          <div class="coll-badge coll-badge--red">East Meets Street</div>
+        </article>
+
+        <!-- Right stack -->
+        <div class="coll-stack">
+          <article class="coll-card" id="coll-speed">
+            <div class="coll-img-wrap">
+              <img src="images/2342bf5b-551a-409c-ab37-84ed7c76c539.jpg" alt="Speed Collection – Hot Wheels graphic tees by UMORA" loading="lazy" />
+              <div class="coll-overlay">
+                <div class="coll-overlay-inner">
+                  <span class="coll-overlay-cat">Collab · 3 Colorways</span>
+                  <h3 class="coll-overlay-title">Speed<br />Collection</h3>
+                  <a href="#products" class="btn btn-light-sm">Explore →</a>
+                </div>
+              </div>
+            </div>
+            <div class="coll-badge coll-badge--gold">Built for Speed</div>
+          </article>
+
+          <article class="coll-card" id="coll-squad">
+            <div class="coll-img-wrap">
+              <img src="images/Model_wearing_embroidered_tunic_…_202608030207.jpg" alt="Squad Collection – Sports graphic tees by UMORA" loading="lazy" />
+              <div class="coll-overlay">
+                <div class="coll-overlay-inner">
+                  <span class="coll-overlay-cat">Sports · Custom Print</span>
+                  <h3 class="coll-overlay-title">Squad<br />Collection</h3>
+                  <a href="#products" class="btn btn-light-sm">Explore →</a>
+                </div>
+              </div>
+            </div>
+            <div class="coll-badge coll-badge--maroon">Field Ready</div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PRODUCTS GRID ══════════════════════════════════════════ -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-eyebrow">All Products</span>
+        <h2 class="section-title">Pick Your<br /><em>Statement</em></h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" role="tablist">
+        <button class="filter-tab active" data-filter="all" role="tab" id="tab-all">All</button>
+        <button class="filter-tab" data-filter="japanese" role="tab" id="tab-japanese">Japanese</button>
+        <button class="filter-tab" data-filter="sports" role="tab" id="tab-sports">Sports</button>
+        <button class="filter-tab" data-filter="vintage" role="tab" id="tab-vintage">Vintage</button>
+        <button class="filter-tab" data-filter="minimal" role="tab" id="tab-minimal">Minimal</button>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+
+        <!-- 1 -->
+        <article class="product-card" data-cat="japanese" id="prod-samurai">
+          <div class="prod-img-wrap">
+            <img src="images/samurai_tee.jpg" alt="Samurai Enso Tee – UMORA" loading="lazy" />
+            <div class="prod-badge prod-badge--new">New</div>
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-samurai-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Japanese</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#fff;border:1px solid #ddd;" title="White"></span>
+                <span class="color-dot" style="background:#1a1a1a;" title="Black"></span>
+                <span class="color-dot" style="background:#8B1A1A;" title="Maroon"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Samurai Enso Tee</h3>
+            <p class="prod-desc">Enso circle meets Kanji brushwork. Bold Japanese artistry on premium cotton.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Made to Order</span>
+              <a href="#order" class="prod-link" id="prod-samurai-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product-card" data-cat="sports" id="prod-speed">
+          <div class="prod-img-wrap">
+            <img src="images/speed_tee.jpg" alt="Speed Collab Tee – UMORA" loading="lazy" />
+            <div class="prod-badge prod-badge--hot">Hot</div>
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-speed-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Collab</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#6B1010;" title="Maroon"></span>
+                <span class="color-dot" style="background:#fff;border:1px solid #ddd;" title="White"></span>
+                <span class="color-dot" style="background:#C9A87C;" title="Sand"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Speed Edit Tee</h3>
+            <p class="prod-desc">Nostalgic racing graphics on a premium oversized silhouette. 3 colorways available.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Made to Order</span>
+              <a href="#order" class="prod-link" id="prod-speed-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product-card" data-cat="sports" id="prod-squad">
+          <div class="prod-img-wrap">
+            <img src="images/squad_tee.jpg" alt="Squad Edit Tee – UMORA" loading="lazy" />
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-squad-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Sports</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#6B1010;" title="Maroon"></span>
+                <span class="color-dot" style="background:#1a1a1a;" title="Black"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Squad Edit Tee</h3>
+            <p class="prod-desc">Custom player graphics + gold varsity back-number. Rep your team in style.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Made to Order</span>
+              <a href="#order" class="prod-link" id="prod-squad-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product-card" data-cat="minimal" id="prod-urban">
+          <div class="prod-img-wrap">
+            <img src="images/urban_tee.jpg" alt="Urban Skyline Tee – UMORA" loading="lazy" />
+            <div class="prod-badge prod-badge--new">New</div>
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-urban-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Minimal</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#1a1a1a;" title="Black"></span>
+                <span class="color-dot" style="background:#fff;border:1px solid #ddd;" title="White"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Urban Skyline Tee</h3>
+            <p class="prod-desc">Minimalist cityscape graphic in crisp white on deep black. Urban aesthetics at their finest.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Made to Order</span>
+              <a href="#order" class="prod-link" id="prod-urban-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product-card" data-cat="vintage" id="prod-vintage">
+          <div class="prod-img-wrap">
+            <img src="images/vintage_tee.jpg" alt="Vintage Retro Tee – UMORA" loading="lazy" />
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-vintage-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Vintage</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#C9A87C;" title="Sand"></span>
+                <span class="color-dot" style="background:#fff;border:1px solid #ddd;" title="White"></span>
+                <span class="color-dot" style="background:#6B4C3B;" title="Brown"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Retro Explorer Tee</h3>
+            <p class="prod-desc">Distressed retro typography on a warm sand base. Vintage soul, modern fit.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Made to Order</span>
+              <a href="#order" class="prod-link" id="prod-vintage-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product-card" data-cat="japanese" id="prod-dragon">
+          <div class="prod-img-wrap">
+            <img src="images/dragon_tee.jpg" alt="Dragon Line Art Tee – UMORA" loading="lazy" />
+            <div class="prod-badge prod-badge--limited">Limited</div>
+            <div class="prod-hover-actions">
+              <a href="#order" class="prod-action-btn" id="prod-dragon-order">Order Now</a>
+            </div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-meta">
+              <span class="prod-cat">Japanese</span>
+              <div class="prod-colors">
+                <span class="color-dot" style="background:#fff;border:1px solid #ddd;" title="White"></span>
+                <span class="color-dot" style="background:#1a1a1a;" title="Black"></span>
+              </div>
+            </div>
+            <h3 class="prod-name">Dragon Line Art Tee</h3>
+            <p class="prod-desc">Intricate dragon line-art rendered in bold black ink on pure white. Limited print run.</p>
+            <div class="prod-footer">
+              <span class="prod-price">Limited Edition</span>
+              <a href="#order" class="prod-link" id="prod-dragon-link">Get Yours →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="products-cta-row">
+        <a href="#order" class="btn btn-dark" id="all-products-order-btn">Order Any Design Custom</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BRAND NUMBERS ══════════════════════════════════════════ -->
+  <section class="brand-numbers" id="brand-numbers">
+    <div class="bn-inner">
+      <div class="bn-block reveal">
+        <span class="bn-num">100<em>%</em></span>
+        <span class="bn-label">Premium Cotton</span>
+      </div>
+      <div class="bn-sep" aria-hidden="true"></div>
+      <div class="bn-block reveal reveal-delay-1">
+        <span class="bn-num">6<em>+</em></span>
+        <span class="bn-label">Graphic Styles</span>
+      </div>
+      <div class="bn-sep" aria-hidden="true"></div>
+      <div class="bn-block reveal reveal-delay-2">
+        <span class="bn-num">∞</span>
+        <span class="bn-label">Custom Designs</span>
+      </div>
+      <div class="bn-sep" aria-hidden="true"></div>
+      <div class="bn-block reveal reveal-delay-3">
+        <span class="bn-num">1<em>:1</em></span>
+        <span class="bn-label">Made to Order</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROCESS ════════════════════════════════════════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-eyebrow">How It Works</span>
+        <h2 class="section-title">From Idea to<br /><em>Wearable Art</em></h2>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step reveal" id="step-01">
+          <div class="ps-number">01</div>
+          <div class="ps-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="ps-title">Choose Your Canvas</h3>
+          <p class="ps-desc">Pick colorway, fit (oversized or drop-shoulder), and base fabric weight. We source only premium 100% cotton.</p>
+        </div>
+
+        <div class="ps-arrow" aria-hidden="true">
+          <svg width="36" height="16" viewBox="0 0 36 16" fill="none"><path d="M0 8h32M27 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+        <div class="process-step reveal reveal-delay-1" id="step-02">
+          <div class="ps-number">02</div>
+          <div class="ps-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3 class="ps-title">Design Your Story</h3>
+          <p class="ps-desc">Share your graphic, idea, or inspiration via DM. Our in-house design team will bring it to life with print-ready precision.</p>
+        </div>
+
+        <div class="ps-arrow" aria-hidden="true">
+          <svg width="36" height="16" viewBox="0 0 36 16" fill="none"><path d="M0 8h32M27 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+        <div class="process-step reveal reveal-delay-2" id="step-03">
+          <div class="ps-number">03</div>
+          <div class="ps-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </div>
+          <h3 class="ps-title">We Print & Deliver</h3>
+          <p class="ps-desc">Your tee is printed with care, quality-checked, and delivered straight to your door. Wear your story loud.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ QUOTE ═══════════════════════════════════════════════════ -->
+  <div class="quote-section">
+    <div class="qs-inner">
+      <blockquote class="qs-quote">
+        <span class="qs-mark">"</span>
+        Every great outfit starts with a great tee.
+        <span class="qs-mark">"</span>
+      </blockquote>
+      <cite class="qs-cite">— U M O R A</cite>
+    </div>
+  </div>
+
+  <!-- ══ ABOUT ═══════════════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-visual reveal">
+          <div class="av-main-wrap">
+            <img src="images/398c3e2c-53d0-42f2-a178-7aebb241920f.jpg" alt="UMORA Premium Tees" class="av-main" loading="lazy" />
+          </div>
+          <div class="av-float-card">
+            <img src="images/urban_tee.jpg" alt="UMORA Urban Tee" class="av-float-img" loading="lazy" />
+          </div>
+          <div class="av-brand-tag">umora.pk</div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-eyebrow">Our Philosophy</span>
+          <h2 class="section-title">Built on<br /><em>Bold Choices</em></h2>
+          <p class="about-p">UMORA was born from a simple belief: what you wear is what you say before you speak. We don't just print tees — we craft wearable statements.</p>
+          <p class="about-p">Every drop is designed in-house, printed to exacting standards, and cut for the modern silhouette. No mass production. No compromises. Only custom, premium pieces made to order — just for you.</p>
+
+          <ul class="about-feats">
+            <li class="af-item reveal">
+              <div class="af-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Exclusive in-house graphic design team</span>
+            </li>
+            <li class="af-item reveal reveal-delay-1">
+              <div class="af-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Premium 100% cotton — oversized & drop-shoulder cuts</span>
+            </li>
+            <li class="af-item reveal reveal-delay-2">
+              <div class="af-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Made-to-order — no minimums, fully custom</span>
+            </li>
+            <li class="af-item reveal reveal-delay-3">
+              <div class="af-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Multiple colorways — White, Black, Maroon, Sand & more</span>
+            </li>
+          </ul>
+          <a href="#order" class="btn btn-dark" id="about-order-btn">Start Your Custom Order</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ COLORWAYS SECTION ══════════════════════════════════════ -->
+  <section class="colorways" id="colorways">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-eyebrow">Available Colorways</span>
+        <h2 class="section-title">Every Shade.<br /><em>Your Choice.</em></h2>
+      </div>
+      <div class="cw-swatches">
+        <div class="cw-swatch reveal">
+          <div class="cw-color" style="background:#ffffff; border: 2px solid #e0e0e0;"></div>
+          <span class="cw-name">Pure White</span>
+        </div>
+        <div class="cw-swatch reveal reveal-delay-1">
+          <div class="cw-color" style="background:#111111;"></div>
+          <span class="cw-name">Jet Black</span>
+        </div>
+        <div class="cw-swatch reveal reveal-delay-2">
+          <div class="cw-color" style="background:#6B1010;"></div>
+          <span class="cw-name">Deep Maroon</span>
+        </div>
+        <div class="cw-swatch reveal reveal-delay-3">
+          <div class="cw-color" style="background:#C9A87C;"></div>
+          <span class="cw-name">Desert Sand</span>
+        </div>
+        <div class="cw-swatch reveal reveal-delay-4">
+          <div class="cw-color" style="background:#2C3E50;"></div>
+          <span class="cw-name">Midnight Navy</span>
+        </div>
+        <div class="cw-swatch reveal" style="--d:0.5s">
+          <div class="cw-color" style="background:#4A4A4A;"></div>
+          <span class="cw-name">Charcoal Grey</span>
+        </div>
+        <div class="cw-swatch reveal" style="--d:0.6s">
+          <div class="cw-color" style="background:#6B4C3B;"></div>
+          <span class="cw-name">Warm Brown</span>
+        </div>
+        <div class="cw-swatch reveal" style="--d:0.7s">
+          <div class="cw-color" style="background:#2D5016;"></div>
+          <span class="cw-name">Forest Green</span>
+        </div>
+      </div>
+      <p class="cw-note">Don't see your color? DM us — we source custom colorways on request.</p>
+    </div>
+  </section>
+
+  <!-- ══ ORDER CTA ═══════════════════════════════════════════════ -->
+  <section class="order-cta" id="order">
+    <div class="oc-bg" aria-hidden="true">ORDER</div>
+    <div class="oc-content">
+      <span class="section-eyebrow light">Ready To Build?</span>
+      <h2 class="oc-title">Your Custom Tee<br /><em>Awaits.</em></h2>
+      <p class="oc-sub">Slide into our DMs on Instagram or visit umora.pk. Share your idea and we'll handle the rest — design, print, and deliver.</p>
+      <div class="oc-actions">
+        <a href="https://www.instagram.com/umora.pk" target="_blank" rel="noopener" class="btn btn-light" id="order-ig-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          DM on Instagram
+        </a>
+        <a href="https://umora.pk" target="_blank" rel="noopener" class="btn btn-outline-light" id="order-site-btn">Visit umora.pk</a>
+      </div>
+      <div class="oc-trust">
+        <span>✦ No minimums</span>
+        <span>✦ Custom designs welcome</span>
+        <span>✦ Fast turnaround</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="ft-brand">
+        <span class="logo-text">U M O R A</span>
+        <p class="ft-tagline">Build Your Style.</p>
+        <div class="ft-socials">
+          <a href="https://www.instagram.com/umora.pk" target="_blank" rel="noopener" class="ft-social" id="footer-ig" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://umora.pk" target="_blank" rel="noopener" class="ft-social" id="footer-web" aria-label="Website">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="ft-cols">
+        <div class="ft-col">
+          <h4 class="ft-col-title">Shop</h4>
+          <ul>
+            <li><a href="#products">All Products</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#order">Custom Order</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Info</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#colorways">Colorways</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4 class="ft-col-title">Contact</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/umora.pk" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://umora.pk" target="_blank" rel="noopener">umora.pk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 UMORA. All rights reserved.</p>
+      <p>Crafted with precision in Pakistan.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
